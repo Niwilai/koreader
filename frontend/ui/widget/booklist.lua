@@ -188,7 +188,7 @@ BookList.collates = {
         end,
     },
     percent_unopened_first = {
-        text = _("percent - unopened first"),
+        text = _("percent – unopened first"),
         menu_order = 70,
         init_sort_func = function()
             return function(a, b)
@@ -213,7 +213,7 @@ BookList.collates = {
         end,
     },
     percent_unopened_last = {
-        text = _("percent - unopened last"),
+        text = _("percent – unopened last"),
         menu_order = 80,
         init_sort_func = function()
             return function(a, b)
