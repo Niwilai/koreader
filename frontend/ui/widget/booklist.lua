@@ -280,7 +280,7 @@ BookList.collates = {
         end,
     },
     title = {
-        text = _("Title"),
+        text = _("title"),
         menu_order = 100,
         item_func = function(item, ui)
             local doc_props = ui.bookinfo:getDocProps(item.path or item.file)
@@ -295,7 +295,7 @@ BookList.collates = {
         end,
     },
     authors = {
-        text = _("Authors"),
+        text = _("authors"),
         menu_order = 110,
         item_func = function(item, ui)
             local doc_props = ui.bookinfo:getDocProps(item.path or item.file)
@@ -314,7 +314,7 @@ BookList.collates = {
         end,
     },
     series = {
-        text = _("Series"),
+        text = _("series"),
         menu_order = 120,
         item_func = function(item, ui)
             local doc_props = ui.bookinfo:getDocProps(item.path or item.file)
@@ -337,7 +337,7 @@ BookList.collates = {
         end,
     },
     keywords = {
-        text = _("Keywords"),
+        text = _("keywords"),
         menu_order = 130,
         item_func = function(item, ui)
             local doc_props = ui.bookinfo:getDocProps(item.path or item.file)
