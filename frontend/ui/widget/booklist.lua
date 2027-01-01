@@ -549,7 +549,7 @@ end
 function BookList.getStatusSelectorValues(for_filter)
     local values = {}
     for _, status in ipairs(BookList.getBookStatuses(for_filter)) do
-        table.insert(values, { BookList.getBookStatusString(status, false, not for_filter), status })
+        table.insert(values, { BookList.getBookStatusValue(status, not for_filter), status })
     end
     return values
 end
