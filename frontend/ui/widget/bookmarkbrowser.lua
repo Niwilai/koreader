@@ -57,14 +57,14 @@ local SORT_DATE_KEY = { -- in annotation
     date_updated = "datetime_updated",
 }
 local SOURCE_STRING = {
-    history                = _("History"),
-    collections            = _("Collections"),
-    selected_files         = _("Selected files"),
-    metadata_archive       = _("Book metadata archive"),
-    home_folder            = _("Home folder"),
-    home_folder_subfolders = _("Home folder with subfolders"),
-    folder                 = _("Folder"),
-    folder_subfolders      = _("Folder with subfolders"),
+    history                = _("history"),
+    collections            = _("collections"),
+    selected_files         = _("selected files"),
+    metadata_archive       = _("book metadata archive"),
+    home_folder            = _("home folder"),
+    home_folder_subfolders = _("home folder with subfolders"),
+    folder                 = _("folder"),
+    folder_subfolders      = _("folder with subfolders"),
 }
 
 local function makeBold(str)
